@@ -1,0 +1,10 @@
+# Exemple uniquement. Adapter le fichier installé dans plugins/VoiceTP.
+guild-id: 0
+salon-modo-id: 0
+general-channels: []
+players: {}
+# Remplacer la ligne players ci-dessus en suivant ce modèle :
+# players:
+#   Exemple:
+#     discord-id: 0
+#     salon-id: 0

@@ -1,0 +1,14 @@
+name: VoiceTP
+version: '1.0-SNAPSHOT'
+main: io.github.skywat3r.voiceTP.VoiceTP
+api-version: '1.21'
+
+commands:
+  voice:
+    description: Permet de move un joueur dans un vocal (renseigné dans la config)
+    usage: /voice micro | /voice vocal <player>
+    permission: voicetp.use
+
+permissions:
+  voicetp.use:
+    default: op

@@ -1,0 +1,17 @@
+.idea/
+.vscode/
+.env*
+*.log
+*.exe
+*.dll
+*.key
+*.pem
+.gradle/
+build/
+out/
+*.jar
+*.class
+*.iml
+config.yml
+!src/main/resources/config.yml
+gradle.properties
